@@ -1,4 +1,4 @@
-# POSECRAFT: a UR7 robot that picks and sorts parts by 6D pose
+# POSECRAFT: Autonomous Robotic Picking and Sorting Using a UR7 Robot and 6D Pose Estimation
 
 A simulated UR7 arm with a Robotiq 2F-85 gripper picks one of five parts from a table
 and puts it in the correct coloured bin. An overhead depth camera (RealSense D455)
