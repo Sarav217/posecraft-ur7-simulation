@@ -14,6 +14,10 @@ New here? Read [POSECRAFT_simple_guide.pdf](POSECRAFT_simple_guide.pdf). It expl
 | housing | small blue box | blue (housing) |
 | unknown | purple round stick | red (reject) |
 
+
+https://github.com/user-attachments/assets/72fbef9c-9ff2-417a-904d-34d8d00c5ae9
+
+
 ## Try it on your computer (free, no account needed)
 
 ```powershell
