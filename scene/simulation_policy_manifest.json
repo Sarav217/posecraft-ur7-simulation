@@ -1,0 +1,318 @@
+{
+  "environment_uuid": "701348f3-ee4d-4ab0-81a6-70fea7a01dc2",
+  "generated_at": "2026-12-25T18:35:23.666921+00:00",
+  "policies": [
+    {
+      "adapter": null,
+      "artifact_backed": false,
+      "artifact_manifest": null,
+      "artifact_readiness": "not_required",
+      "artifact_status": null,
+      "asset_registry_id": "intel/realsensed455",
+      "asset_uuid": "099542d5-8de8-4e2d-80b3-744dfea447df",
+      "controller_policy_catalog_key": null,
+      "controller_policy_slug": null,
+      "controller_policy_uuid": null,
+      "controller_ref": null,
+      "enabled": false,
+      "execution_contract": null,
+      "execution_quality": "runtime_adapter",
+      "joint_output_expected": false,
+      "missing_requirements": [
+        "controller_policy",
+        "runtime_target"
+      ],
+      "mlmodel_catalog_key": null,
+      "mlmodel_slug": null,
+      "mlmodel_uuid": null,
+      "output_contract": null,
+      "policy_adapter": null,
+      "policy_config": null,
+      "policy_output_contract": null,
+      "policy_ref": null,
+      "readiness": "needs_setup",
+      "reason": null,
+      "requires_policy_file": false,
+      "runtime_kind": "simulation",
+      "simulation_backend": "mujoco",
+      "twin_name": "Overhead RGB-D Camera",
+      "twin_uuid": "60d367a3-83bc-4206-a6f4-30e2d83cafef",
+      "warnings": [
+        "missing_default_controller"
+      ]
+    },
+    {
+      "adapter": "joint_target",
+      "artifact_backed": false,
+      "artifact_manifest": null,
+      "artifact_readiness": "not_required",
+      "artifact_status": null,
+      "asset_registry_id": "universal_robots/ur7",
+      "asset_uuid": "89605c93-8a1b-4d14-aa88-c6f592a08837",
+      "controller_policy_catalog_key": "controller:keyboard-ur7:v1",
+      "controller_policy_slug": null,
+      "controller_policy_uuid": "8b358e8b-94f8-4929-b0b3-1532945d3b5c",
+      "controller_ref": {
+        "kind": "uuid",
+        "value": "8b358e8b-94f8-4929-b0b3-1532945d3b5c"
+      },
+      "enabled": true,
+      "execution_contract": "control.joint_target.v1",
+      "execution_quality": "runtime_adapter",
+      "joint_output_expected": false,
+      "missing_requirements": [],
+      "mlmodel_catalog_key": null,
+      "mlmodel_slug": null,
+      "mlmodel_uuid": null,
+      "output_contract": "control.joint_state.v1",
+      "policy_adapter": "joint_target",
+      "policy_config": null,
+      "policy_output_contract": "control.joint_state.v1",
+      "policy_ref": {
+        "kind": "uuid",
+        "value": "8b358e8b-94f8-4929-b0b3-1532945d3b5c"
+      },
+      "readiness": "ready",
+      "reason": null,
+      "requires_policy_file": false,
+      "runtime_kind": "simulation",
+      "simulation_backend": "mujoco",
+      "twin_name": "POSECRAFT UR7",
+      "twin_uuid": "7d7ab587-d8cd-46f7-ba8d-82c31146d60f",
+      "warnings": []
+    },
+    {
+      "adapter": null,
+      "artifact_backed": false,
+      "artifact_manifest": null,
+      "artifact_readiness": "not_required",
+      "artifact_status": null,
+      "asset_registry_id": "cyberwave/standard-cam",
+      "asset_uuid": "6bce0a96-860f-4fa0-994c-f78f64cc1fc3",
+      "controller_policy_catalog_key": null,
+      "controller_policy_slug": null,
+      "controller_policy_uuid": null,
+      "controller_ref": null,
+      "enabled": false,
+      "execution_contract": null,
+      "execution_quality": "runtime_adapter",
+      "joint_output_expected": false,
+      "missing_requirements": [
+        "controller_policy",
+        "runtime_target"
+      ],
+      "mlmodel_catalog_key": null,
+      "mlmodel_slug": null,
+      "mlmodel_uuid": null,
+      "output_contract": null,
+      "policy_adapter": null,
+      "policy_config": null,
+      "policy_output_contract": null,
+      "policy_ref": null,
+      "readiness": "needs_setup",
+      "reason": null,
+      "requires_policy_file": false,
+      "runtime_kind": "simulation",
+      "simulation_backend": "mujoco",
+      "twin_name": "UR7 Wrist Camera",
+      "twin_uuid": "a0de1d27-924b-46cb-895c-ddc4a763a331",
+      "warnings": [
+        "missing_default_controller"
+      ]
+    },
+    {
+      "adapter": null,
+      "artifact_backed": false,
+      "artifact_manifest": null,
+      "artifact_readiness": "not_required",
+      "artifact_status": null,
+      "asset_registry_id": "dheshs-workspace/posecraft-robotiq-2f-85-mujoco",
+      "asset_uuid": "4894455f-1adf-4f93-8c02-11cb66bc12f7",
+      "controller_policy_catalog_key": null,
+      "controller_policy_slug": null,
+      "controller_policy_uuid": null,
+      "controller_ref": null,
+      "enabled": false,
+      "execution_contract": null,
+      "execution_quality": "runtime_adapter",
+      "joint_output_expected": false,
+      "missing_requirements": [
+        "controller_policy",
+        "runtime_target"
+      ],
+      "mlmodel_catalog_key": null,
+      "mlmodel_slug": null,
+      "mlmodel_uuid": null,
+      "output_contract": null,
+      "policy_adapter": null,
+      "policy_config": null,
+      "policy_output_contract": null,
+      "policy_ref": null,
+      "readiness": "needs_setup",
+      "reason": null,
+      "requires_policy_file": false,
+      "runtime_kind": "simulation",
+      "simulation_backend": "mujoco",
+      "twin_name": "UR7 Gripper (MuJoCo 2F-85)",
+      "twin_uuid": "6665dad2-4128-415c-857b-d76c0c32a56a",
+      "warnings": [
+        "missing_default_controller"
+      ]
+    }
+  ],
+  "procedural_primitives": [
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__floor__0",
+      "dynamic": false,
+      "external_id": "floor",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.35
+      },
+      "body_name": "procedural__pick_table__0",
+      "dynamic": false,
+      "external_id": "pick-table",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__bin_metal__0",
+      "dynamic": false,
+      "external_id": "bin-metal",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__bin_housing__0",
+      "dynamic": false,
+      "external_id": "bin-housing",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__bin_reject__0",
+      "dynamic": false,
+      "external_id": "bin-reject",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__part_bracket__0",
+      "dynamic": true,
+      "external_id": "part-bracket",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__part_gear__0",
+      "dynamic": true,
+      "external_id": "part-gear",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__part_shaft__0",
+      "dynamic": true,
+      "external_id": "part-shaft",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__part_housing__0",
+      "dynamic": true,
+      "external_id": "part-housing",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__part_unknown__0",
+      "dynamic": true,
+      "external_id": "part-unknown",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__ur7_pedestal__0",
+      "dynamic": false,
+      "external_id": "ur7-pedestal",
+      "fixed_base": true
+    }
+  ],
+  "runtime_kind": "simulation",
+  "sha256": "c72843fea483e50b11bb83cc69b06cad6333527d24e18720cd280de6c68fa9d6",
+  "simulation_backend": "mujoco",
+  "twin_root_anchors": {
+    "6665dad2-4128-415c-857b-d76c0c32a56a": {
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    "7d7ab587-d8cd-46f7-ba8d-82c31146d60f": {
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    }
+  },
+  "version": "simulation_policy_manifest.v1"
+}

@@ -1,0 +1,4 @@
+* text=auto
+*.obj -text
+*.stl binary
+*.mp4 binary

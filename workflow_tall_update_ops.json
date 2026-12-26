@@ -1,0 +1,227 @@
+[
+{
+"op": "update_node_parameters",
+"node": "ba6a98e5-66e8-4b87-a15c-102c34c9ff5c",
+"parameters": {
+"positions": {
+"shoulder_pan_joint": -1.8225,
+"shoulder_lift_joint": -0.9934,
+"elbow_joint": 0.8377,
+"wrist_1_joint": -1.4152,
+"wrist_2_joint": -1.5708,
+"wrist_3_joint": 0.669
+},
+"twin_uuid": "7d7ab587-d8cd-46f7-ba8d-82c31146d60f"
+}
+},
+{
+"op": "update_node_parameters",
+"node": "6cfdc9d4-2ba7-4e40-82dc-2435d2eef3b4",
+"parameters": {
+"positions": {
+"shoulder_pan_joint": -1.8225,
+"shoulder_lift_joint": -0.9577,
+"elbow_joint": 1.2569,
+"wrist_1_joint": -1.8701,
+"wrist_2_joint": -1.5708,
+"wrist_3_joint": 0.669
+},
+"twin_uuid": "7d7ab587-d8cd-46f7-ba8d-82c31146d60f"
+}
+},
+{
+"op": "update_node_parameters",
+"node": "602ab7ac-7d73-4d3e-adcb-ed706f77e0a0",
+"parameters": {
+"positions": {
+"shoulder_pan_joint": -1.8225,
+"shoulder_lift_joint": -0.8563,
+"elbow_joint": 1.3737,
+"wrist_1_joint": -2.0883,
+"wrist_2_joint": -1.5708,
+"wrist_3_joint": 0.669
+},
+"twin_uuid": "7d7ab587-d8cd-46f7-ba8d-82c31146d60f"
+}
+},
+{
+"op": "update_node_parameters",
+"node": "cea677e0-7ae1-4967-9ec0-8efe1b336d96",
+"parameters": {
+"positions": {
+"shoulder_pan_joint": -1.8224,
+"shoulder_lift_joint": -0.9765,
+"elbow_joint": 1.2082,
+"wrist_1_joint": -1.8025,
+"wrist_2_joint": -1.5708,
+"wrist_3_joint": 0.6691
+},
+"twin_uuid": "7d7ab587-d8cd-46f7-ba8d-82c31146d60f"
+}
+},
+{
+"op": "update_node_parameters",
+"node": "ea847d5f-f87f-4f76-a0eb-f4a74c9da833",
+"parameters": {
+"positions": {
+"shoulder_pan_joint": -2.5208,
+"shoulder_lift_joint": -1.483,
+"elbow_joint": 1.8652,
+"wrist_1_joint": -1.953,
+"wrist_2_joint": -1.5707,
+"wrist_3_joint": -0.0293
+},
+"twin_uuid": "7d7ab587-d8cd-46f7-ba8d-82c31146d60f"
+}
+},
+{
+"op": "update_node_parameters",
+"node": "4e60d675-1de2-4ecd-8a2c-af4905cd0f50",
+"parameters": {
+"positions": {
+"shoulder_pan_joint": -1.8225,
+"shoulder_lift_joint": -0.8763,
+"elbow_joint": 1.3461,
+"wrist_1_joint": -2.0407,
+"wrist_2_joint": -1.5708,
+"wrist_3_joint": 0.669
+},
+"twin_uuid": "7d7ab587-d8cd-46f7-ba8d-82c31146d60f"
+}
+},
+{
+"op": "update_node_parameters",
+"node": "8dbda9de-cea0-417c-b672-3e63e9ca9953",
+"parameters": {
+"positions": {
+"shoulder_pan_joint": -1.8225,
+"shoulder_lift_joint": -0.8964,
+"elbow_joint": 1.3185,
+"wrist_1_joint": -1.993,
+"wrist_2_joint": -1.5708,
+"wrist_3_joint": 0.669
+},
+"twin_uuid": "7d7ab587-d8cd-46f7-ba8d-82c31146d60f"
+}
+},
+{
+"op": "update_node_parameters",
+"node": "60c186c8-a856-41b6-843a-6d8b7774d69f",
+"parameters": {
+"positions": {
+"shoulder_pan_joint": -1.8224,
+"shoulder_lift_joint": -0.9164,
+"elbow_joint": 1.291,
+"wrist_1_joint": -1.9454,
+"wrist_2_joint": -1.5708,
+"wrist_3_joint": 0.6691
+},
+"twin_uuid": "7d7ab587-d8cd-46f7-ba8d-82c31146d60f"
+}
+},
+{
+"op": "update_node_parameters",
+"node": "9a316e06-b9f1-43a5-8002-f167a6e64f24",
+"parameters": {
+"positions": {
+"shoulder_pan_joint": -1.8224,
+"shoulder_lift_joint": -0.9364,
+"elbow_joint": 1.2634,
+"wrist_1_joint": -1.8978,
+"wrist_2_joint": -1.5708,
+"wrist_3_joint": 0.6691
+},
+"twin_uuid": "7d7ab587-d8cd-46f7-ba8d-82c31146d60f"
+}
+},
+{
+"op": "update_node_parameters",
+"node": "a8f366eb-8907-4e07-be3c-2900e5ad1eaa",
+"parameters": {
+"positions": {
+"shoulder_pan_joint": -1.8224,
+"shoulder_lift_joint": -0.9565,
+"elbow_joint": 1.2358,
+"wrist_1_joint": -1.8501,
+"wrist_2_joint": -1.5708,
+"wrist_3_joint": 0.6691
+},
+"twin_uuid": "7d7ab587-d8cd-46f7-ba8d-82c31146d60f"
+}
+},
+{
+"op": "update_node_parameters",
+"node": "f8d6ab7a-c565-4c6f-936e-3028b1edea96",
+"parameters": {
+"positions": {
+"shoulder_pan_joint": -1.9388,
+"shoulder_lift_joint": -1.0609,
+"elbow_joint": 1.3177,
+"wrist_1_joint": -1.8276,
+"wrist_2_joint": -1.5708,
+"wrist_3_joint": 0.5527
+},
+"twin_uuid": "7d7ab587-d8cd-46f7-ba8d-82c31146d60f"
+}
+},
+{
+"op": "update_node_parameters",
+"node": "3afbb828-28af-4382-b645-689ef071c58c",
+"parameters": {
+"positions": {
+"shoulder_pan_joint": -2.0552,
+"shoulder_lift_joint": -1.1453,
+"elbow_joint": 1.4272,
+"wrist_1_joint": -1.8527,
+"wrist_2_joint": -1.5708,
+"wrist_3_joint": 0.4363
+},
+"twin_uuid": "7d7ab587-d8cd-46f7-ba8d-82c31146d60f"
+}
+},
+{
+"op": "update_node_parameters",
+"node": "52d5ef88-ea8c-40c9-84e8-8a4d708edcc1",
+"parameters": {
+"positions": {
+"shoulder_pan_joint": -2.1716,
+"shoulder_lift_joint": -1.2298,
+"elbow_joint": 1.5367,
+"wrist_1_joint": -1.8778,
+"wrist_2_joint": -1.5707,
+"wrist_3_joint": 0.3199
+},
+"twin_uuid": "7d7ab587-d8cd-46f7-ba8d-82c31146d60f"
+}
+},
+{
+"op": "update_node_parameters",
+"node": "c32040af-7fa7-43e6-ba30-5f4c85b1744d",
+"parameters": {
+"positions": {
+"shoulder_pan_joint": -2.288,
+"shoulder_lift_joint": -1.3142,
+"elbow_joint": 1.6462,
+"wrist_1_joint": -1.9028,
+"wrist_2_joint": -1.5707,
+"wrist_3_joint": 0.2035
+},
+"twin_uuid": "7d7ab587-d8cd-46f7-ba8d-82c31146d60f"
+}
+},
+{
+"op": "update_node_parameters",
+"node": "ee8b0586-3b8b-44cf-91a6-278ab2c84450",
+"parameters": {
+"positions": {
+"shoulder_pan_joint": -2.4044,
+"shoulder_lift_joint": -1.3986,
+"elbow_joint": 1.7557,
+"wrist_1_joint": -1.9279,
+"wrist_2_joint": -1.5707,
+"wrist_3_joint": 0.0871
+},
+"twin_uuid": "7d7ab587-d8cd-46f7-ba8d-82c31146d60f"
+}
+}
+]

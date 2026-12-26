@@ -1,0 +1,7 @@
+cyberwave==0.7.8
+numpy
+scipy
+opencv-python-headless
+pillow
+mujoco
+reportlab
